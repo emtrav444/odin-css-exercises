@@ -1,0 +1,19 @@
+.odd {
+  background-color: #ffb6c1;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#two {
+  color: rgb(0, 0, 255);
+  font-size: 2.25rem;
+}
+
+.font-size {
+  font-size: 1.5rem;
+}
+
+#four {
+  font-weight: bold;
+  font-size: 1.5rem;
+  background-color: hsl(120, 73%, 75%);
+}
